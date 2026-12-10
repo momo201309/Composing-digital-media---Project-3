@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h1 class="fw-bold mb-1">Resume / Curriculum Vitae</h1>
+        <p class="text-muted mb-0">Sewickley, PA &bull; 412-660-4100 &bull; huntmomo@gmail.com</p>
+    </div>
+    <button onclick="window.print()" class="btn btn-outline-dark btn-sm">Print / Save PDF</button>
+</div>
+
+<div class="row g-4">
+    <!-- Left Column: Education, Skills, Achievements -->
+    <div class="col-lg-4">
+        <!-- Education Card -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h2 class="h5 fw-bold border-bottom pb-2 mb-3">Education</h2>
+                <div class="mb-3">
+                    <h3 class="h6 fw-bold mb-0">University of Pittsburgh</h3>
+                    <div class="small text-muted">2024 – Present</div>
+                    <p class="small mb-0">Dietrich School of Arts and Sciences<br>B.S. Major in Ecology and Evolution</p>
+                </div>
+                <div>
+                    <h3 class="h6 fw-bold mb-0">Avonworth High School</h3>
+                    <div class="small text-muted">2020 – 2024 &bull; GPA: 4.0</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap Component 4: Badges (Skills) -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h2 class="h5 fw-bold border-bottom pb-2 mb-3">Core Skills</h2>
+                <div class="d-flex flex-wrap gap-2">
+                    <span class="badge bg-light text-dark border p-2">Organization &amp; Time Management</span>
+                    <span class="badge bg-light text-dark border p-2">Interpersonal &amp; Social Skills</span>
+                    <span class="badge bg-light text-dark border p-2">Analytical Problem-Solving</span>
+                    <span class="badge bg-light text-dark border p-2">Clear Verbal &amp; Written Communication</span>
+                    <span class="badge bg-light text-dark border p-2">Critical Thinking</span>
+                    <span class="badge bg-light text-dark border p-2">Attention to Detail</span>
+                    <span class="badge bg-light text-dark border p-2">Team &amp; Independent Work</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bootstrap Component 5: List Group (Achievements) -->
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h2 class="h5 fw-bold border-bottom pb-2 mb-3">Honors &amp; Achievements</h2>
+                <ul class="list-group list-group-flush small">
+                    <li class="list-group-item px-0"><strong>PJAS Region 7:</strong> 1st Place Winner</li>
+                    <li class="list-group-item px-0"><strong>PJAS State Competition:</strong> State Qualifier &amp; 2nd Place Winner</li>
+                    <li class="list-group-item px-0"><strong>National Honor Society:</strong> High School Inductee</li>
+                    <li class="list-group-item px-0"><strong>Athletics:</strong> Scholar Athlete Award</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Right Column: Work Experience using Bootstrap Component 6: Accordion -->
+    <div class="col-lg-8">
+        <div class="card shadow-sm p-4">
+            <h2 class="h5 fw-bold border-bottom pb-2 mb-3">Work &amp; Leadership Experience</h2>
+            
+            <div class="accordion" id="experienceAccordion">
+                <!-- Role 1 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#jobOne" aria-expanded="true">
+                            Student Worker — Falk Laboratory School (2025 – Present)
+                        </button>
+                    </h2>
+                    <div id="jobOne" class="accordion-collapse collapse show" data-bs-parent="#experienceAccordion">
+                        <div class="accordion-body">
+                            <ul class="mb-0">
+                                <li>Assist teachers with classroom instruction, student project support, and child supervision.</li>
+                                <li>Prepare art materials, set up classrooms prior to lessons, and maintain organized supply areas.</li>
+                                <li>Handle administrative tasks including printing, laminating, and duplicating instructional materials.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Role 2 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#jobTwo" aria-expanded="false">
+                            Extended Day Worker — Falk Laboratory School (2024 – 2025)
+                        </button>
+                    </h2>
+                    <div id="jobTwo" class="accordion-collapse collapse" data-bs-parent="#experienceAccordion">
+                        <div class="accordion-body">
+                            <ul class="mb-0">
+                                <li>Organized and led age-appropriate after-school activities while maintaining a safe, positive environment.</li>
+                                <li>Managed daily student check-in/check-out procedures and enforced school safety policies.</li>
+                                <li>Communicated clearly with parents and faculty while keeping play spaces clean and organized.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Role 3 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#jobThree" aria-expanded="false">
+                            Basketball Manager — Falk Laboratory School (2022 – 2024)
+                        </button>
+                    </h2>
+                    <div id="jobThree" class="accordion-collapse collapse" data-bs-parent="#experienceAccordion">
+                        <div class="accordion-body">
+                            <ul class="mb-0">
+                                <li>Maintained the official scorebook and operated the scoreboard during live games.</li>
+                                <li>Collaborated with the Athletic Director, coaches, and referees to ensure smooth game operations.</li>
+                                <li>Troubleshot equipment/technical issues on the spot and managed gymnasium setup and breakdown.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
